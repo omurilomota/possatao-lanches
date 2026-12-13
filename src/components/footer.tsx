@@ -74,7 +74,7 @@ export function Footer() {
       <div className="border-t border-bark/60 py-4">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-1 px-4 text-[11px] text-latte/50 sm:flex-row sm:px-6">
           <p>© 2026 {STORE.name}</p>
-          <p>Cardápio e taxas ilustrativos · valores a confirmar com a loja</p>
+          <p>Demonstração — dados fictícios · Cardápio e taxas ilustrativos · valores a confirmar com a loja</p>
         </div>
         <p className="mx-auto mt-2 max-w-6xl px-4 text-center text-[10px] text-latte/25 sm:px-6">
           <a

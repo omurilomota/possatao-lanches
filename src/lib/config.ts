@@ -27,8 +27,6 @@ export const STORE = {
   facebook: "https://www.facebook.com/Deliverypossatao",
   facebookHandle: "/Deliverypossatao",
   siteUrl: "https://possatao-lanches.vercel.app",
-  googleRating: 4.5,
-  googleReviews: 82,
   mapsEmbed:
     "https://maps.google.com/maps?q=-21.5100,-51.4300&z=16&hl=pt-BR&output=embed",
   mapsDirections:

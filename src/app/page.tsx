@@ -4,7 +4,7 @@ import { Bike, BookOpenText, MapPin, Navigation, Phone } from "lucide-react";
 import { formatBRL, RULES, STORE, WA_DEFAULT_LINK } from "@/lib/config";
 import { getMenuPayload } from "@/lib/server";
 import type { MenuItemDTO } from "@/lib/types";
-import { OpenBadge, Reveal, SectionHeading, Stars } from "@/components/ui";
+import { OpenBadge, Reveal, SectionHeading } from "@/components/ui";
 import { QuickAdd } from "@/components/menu-browser";
 
 export const dynamic = "force-dynamic";
@@ -16,15 +16,6 @@ const MARQUEE = [
   "Porção mista",
   "Suco de acerola",
   "Entrega grátis acima de R$ 60",
-];
-
-const REVIEWS = [
-  { name: "João Marques", text: "Lanche muito bom, recomendo." },
-  {
-    name: "Enginstrel",
-    text: "Melhor é o MC Passatão. Atendimento muito bom. Os combos são bons.",
-  },
-  { name: "Noemí Bonfim", text: "Os lanches e porções são deliciosos." },
 ];
 
 function FeaturedCard({ item, first }: { item: MenuItemDTO; first: boolean }) {
@@ -287,46 +278,8 @@ export default async function Home() {
                 </dl>
               </Reveal>
 
-              <Reveal delay={200}>
-                <dl className="mt-9 flex gap-8 border-t border-coal/15 pt-6">
-                  {[
-                    { v: "8 anos", l: "de chapa" },
-                    { v: "4,5★", l: "no Google" },
-                    { v: "82", l: "avaliações" },
-                  ].map((s) => (
-                    <div key={s.l}>
-                      <dd className="font-display text-3xl leading-none text-ember-deep">{s.v}</dd>
-                      <dd className="mt-1 text-xs font-bold uppercase tracking-wider text-coal/50">{s.l}</dd>
-                    </div>
-                  ))}
-                </dl>
-              </Reveal>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* ── AVALIAÇÕES ───────────────────────────────── */}
-      <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <SectionHeading kicker="No Google" title={<>A CIDADE <span className="text-ember">RECOMENDA</span></>}>
-          <span className="inline-flex items-center gap-2">
-            <Stars value={4.5} className="size-5" />
-            <strong className="text-cream">4,5 no Google</strong> · 82 avaliações
-          </span>
-        </SectionHeading>
-        <div className="grid gap-5 md:grid-cols-3">
-          {REVIEWS.map((r, i) => (
-            <Reveal key={r.name} delay={i * 80}>
-              <figure className="h-full border-l-4 border-ember bg-soot px-5 py-5">
-                <blockquote className="text-[15px] leading-snug text-cream/90">
-                  “{r.text}”
-                </blockquote>
-                <figcaption className="mt-3 text-xs font-black uppercase tracking-wider text-latte/70">
-                  {r.name} · Google
-                </figcaption>
-              </figure>
-            </Reveal>
-          ))}
         </div>
       </section>
 

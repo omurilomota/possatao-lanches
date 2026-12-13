@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     description: "O lanchão da cidade. Peça pelo cardápio digital, receba em casa.",
     images: ["/images/hero-burger.jpg"],
   },
-  robots: { index: true, follow: true },
+  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
@@ -96,11 +96,6 @@ const restaurantJsonLd = {
       closes: "00:20",
     },
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: STORE.googleRating,
-    reviewCount: STORE.googleReviews,
-  },
   hasMenu: `${STORE.siteUrl}/cardapio`,
   acceptsReservations: false,
   foundingDate: "2018-06-04",
