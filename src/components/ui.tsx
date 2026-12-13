@@ -7,8 +7,6 @@ import {
   CupSoda,
   Package,
   Sandwich,
-  Star,
-  StarHalf,
   Utensils,
   UtensilsCrossed,
   type LucideIcon,
@@ -122,23 +120,6 @@ export function Reveal({
     <div ref={ref} className={`reveal ${className}`} style={{ transitionDelay: `${delay}ms` }}>
       {children}
     </div>
-  );
-}
-
-export function Stars({ value, className = "size-4" }: { value: number; className?: string }) {
-  const full = Math.floor(value);
-  const half = value - full >= 0.25 && value - full < 0.85;
-  const extra = value - full >= 0.85 ? 1 : 0;
-  return (
-    <span className="inline-flex items-center gap-0.5 text-mustard" aria-label={`${value} de 5 estrelas`}>
-      {Array.from({ length: full + extra }).map((_, i) => (
-        <Star key={i} className={`${className} fill-current`} aria-hidden />
-      ))}
-      {half && <StarHalf className={`${className} fill-current`} aria-hidden />}
-      {Array.from({ length: 5 - full - extra - (half ? 1 : 0) }).map((_, i) => (
-        <Star key={`e${i}`} className={`${className} opacity-25`} aria-hidden />
-      ))}
-    </span>
   );
 }
 
